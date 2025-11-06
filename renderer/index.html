@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Quran Journal</title>
+    <style>
+        body {
+            font-family: Poppins, sans-serif;
+            background: linear-gradient(135deg, #f4e1f2, #c8e5f3);
+            text-align: center;
+            padding: 40px;
+            color: #333;
+        }
+
+        .box {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            width: 70%;
+            margin: auto;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        input[type="text"] {
+            width: 60%;
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid #aaa;
+            margin-top: 10px;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 12px 20px;
+            margin-top: 15px;
+            border: none;
+            background: #8e44ad;
+            color: white;
+            border-radius: 14px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #732d91;
+        }
+
+        table {
+            margin-top: 20px;
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+        }
+
+        th {
+            background: #8e44ad;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>🔎 Search Surah</h1>
+        <input type="text" id="name" placeholder="Enter surah name">
+        <br>
+        <button id="searchBtn">Search</button>
+        <button id="viewBtn">📄 View Saved Notes</button>
+        <button id="backSearchBtn" style="display:none;">⬅️ Back</button>
+        <div id="result"></div>
+        <button id="selfreflectBtn" style="display:none;">📘 Create Notes</button>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
